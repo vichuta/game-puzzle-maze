@@ -1,0 +1,11 @@
+node_modules
+.nuxt
+.output
+.data
+dist
+artifact
+*.log
+.env
+
+# Internal notes, kept local only
+PITCH.md

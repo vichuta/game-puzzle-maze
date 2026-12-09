@@ -1,0 +1,25 @@
+{
+  "name": "wire-maze",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "vitest run",
+    "verify-levels": "vitest run tests/levels.test.ts",
+    "artifact": "nuxt generate && node scripts/inline-artifact.mjs"
+  },
+  "dependencies": {
+    "nuxt": "3.15.1",
+    "vue": "3.5.13"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "6.13.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
